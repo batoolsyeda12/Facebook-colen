@@ -1,0 +1,99 @@
+body {
+    background-color: #f0f2f5;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left {
+    margin-right: 60px;
+}
+
+.logo-img {
+    width: 300px; /* Apni image ke hisab se adjust karen */
+    margin-bottom: 10px;
+    display: block;
+}
+
+.desc {
+    font-size: 28px;
+    color: #333;
+    margin-top: 0;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-box {
+    background: #fff;
+    padding: 20px 20px 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px 0px rgba(0,0,0,0.1);
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.input {
+    margin-bottom: 10px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    padding-left: 10px;
+    font-size: 16px;
+}
+
+.login-btn {
+    background-color: #1877f2;
+    color: #fff;
+    border: none;
+    height: 40px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.forgot {
+    text-align: center;
+    color: #1877f2;
+    font-size: 15px;
+    margin-bottom: 10px;
+    text-decoration: none;
+}
+
+hr {
+    margin: 15px 0;
+    border: 0.5px solid #ddd;
+}
+
+.create-btn {
+    background-color: #42b72a;
+    color: #fff;
+    border: none;
+    height: 40px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+.page-link {
+    margin-top: 20px;
+    font-size: 15px;
+    color: #1c1e21;
+    text-align: center;
+}

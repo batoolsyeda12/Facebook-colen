@@ -1,0 +1,6 @@
+facebook login color
+#0866ff
+creat button color
+#42b72a
+font use
+Helvetica, Arial, sans-serif
